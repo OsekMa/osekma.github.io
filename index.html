@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Osek Ma</title>
+  <meta name="description" content="Sites and projects by Osek Ma, including SEO Signal, AI Jet, DTCify, and more.">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f6f1;
+      --surface: #fdfdfa;
+      --ink: #202724;
+      --muted: #59635f;
+      --line: #d9dfd9;
+      --accent: #17624d;
+      --accent-hover: #104b3b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration-thickness: 2px;
+    }
+
+    a:focus-visible {
+      border-radius: 2px;
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .page {
+      width: min(100% - 48px, 920px);
+      margin-inline: auto;
+    }
+
+    header {
+      padding: 88px 0 58px;
+    }
+
+    h1,
+    .site-name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 500;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: 52px;
+      line-height: 1.08;
+    }
+
+    .intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 19px;
+    }
+
+    main {
+      padding-bottom: 76px;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 17px;
+      border-bottom: 1px solid var(--ink);
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 650;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .site-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .site-item {
+      display: grid;
+      grid-template-columns: minmax(190px, 0.72fr) minmax(0, 1.28fr);
+      gap: 28px;
+      padding: 22px 0 24px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .site-name {
+      display: inline-block;
+      margin-bottom: 3px;
+      font-size: 22px;
+      line-height: 1.35;
+    }
+
+    .site-url {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    .site-description {
+      margin: 1px 0 0;
+      color: #39423e;
+    }
+
+    footer {
+      padding: 22px 0 38px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        width: min(100% - 36px, 920px);
+      }
+
+      header {
+        padding: 58px 0 43px;
+      }
+
+      h1 {
+        font-size: 42px;
+      }
+
+      .intro {
+        max-width: 30ch;
+        font-size: 17px;
+      }
+
+      main {
+        padding-bottom: 54px;
+      }
+
+      .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 4px;
+        padding-bottom: 13px;
+      }
+
+      .site-item {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+        padding: 19px 0 21px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Osek Ma</h1>
+      <p class="intro">I work in SEO and build websites and tools.</p>
+    </header>
+
+    <main>
+      <section aria-labelledby="sites-heading">
+        <div class="section-heading">
+          <h2 id="sites-heading">Sites</h2>
+          <p>Here are the sites I run.</p>
+        </div>
+
+        <ul class="site-list">
+          <li class="site-item">
+            <div>
+              <a class="site-name" href="https://seosignal.app">SEO Signal</a>
+              <span class="site-url">https://seosignal.app</span>
+            </div>
+            <p class="site-description">A tool that turns Google Search Console data into a daily SEO brief, evidence-backed signals, prioritized recommendations, and share-ready reports.</p>
+          </li>
+          <li class="site-item">
+            <div>
+              <a class="site-name" href="https://aijet.cc">AI Jet</a>
+              <span class="site-url">https://aijet.cc</span>
+            </div>
+            <p class="site-description">A free AI tools directory where you can browse tools for writing, image generation, PDF analysis, and more, and submit a tool to be listed.</p>
+          </li>
+          <li class="site-item">
+            <div>
+              <a class="site-name" href="https://dtcify.com">DTCify</a>
+              <span class="site-url">https://dtcify.com</span>
+            </div>
+            <p class="site-description">A directory of independent direct-to-consumer brands, with shipping, returns, pricing, and support details collected from official brand pages, plus brand stories and ecommerce tools.</p>
+          </li>
+          <li class="site-item">
+            <div>
+              <a class="site-name" href="https://aiuseful.cc">AI Useful</a>
+              <span class="site-url">https://aiuseful.cc</span>
+            </div>
+            <p class="site-description">A directory of useful AI tools for productivity, content creation, design, coding, and other tasks, with short guides and links to each product.</p>
+          </li>
+          <li class="site-item">
+            <div>
+              <a class="site-name" href="https://greatooly.com">Greatooly</a>
+              <span class="site-url">https://greatooly.com</span>
+            </div>
+            <p class="site-description">A directory of useful everyday apps, starting with iPhone picks that include features, pricing notes, and links to official sources.</p>
+          </li>
+          <li class="site-item">
+            <div>
+              <a class="site-name" href="https://fibflx.com">Fibflx</a>
+              <span class="site-url">https://fibflx.com</span>
+            </div>
+            <p class="site-description">A clothing shop that focuses on premium fabrics and timeless styles, including cashmere sweaters, wool coats, and other seasonal pieces.</p>
+          </li>
+          <li class="site-item">
+            <div>
+              <a class="site-name" href="https://osek.ai">Osek</a>
+              <span class="site-url">https://osek.ai</span>
+            </div>
+            <p class="site-description">A personal site about SEO and the projects I build, including free tools for page SEO analysis, keyword density, and AI crawler checks.</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <a href="https://github.com/OsekMa">github.com/OsekMa</a>
+    </footer>
+  </div>
+</body>
+</html>
